@@ -9,8 +9,6 @@
     <meta name="author" content="Vajra Precast Industry">
     <meta name="robots" content="index, follow">
 
-    <meta name="google-site-verification" content="iHI9Dbv3zW58UUgINPeG6TCCFLhi7bmsvJ_lYlS-s38" />
-
     <!-- Canonical URL for GitHub Pages SEO -->
     <link rel="canonical" href="https://vajraprecastindustry.github.io/Vajra-Precast-Industry/">
     <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
@@ -234,8 +232,8 @@
             display: none;
             background: var(--primary-blue-dark);
             color: rgba(255, 255, 255, 0.88);
-            font-size: 0.8rem;
-            padding: 8px 0;
+            font-size: 0.74rem;
+            padding: 7px 0;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
@@ -249,18 +247,21 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 16px;
         }
 
         .top-bar-items {
             display: flex;
-            gap: 20px;
+            gap: 14px;
             align-items: center;
+            flex-wrap: nowrap;
         }
 
         .top-bar-item {
             display: flex;
             align-items: center;
-            gap: 7px;
+            gap: 6px;
+            white-space: nowrap;
         }
 
         .top-bar-item i {
@@ -294,12 +295,13 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 16px;
             height: 70px;
         }
 
         @media (min-width: 768px) {
             .nav-container {
-                height: 82px;
+                height: 78px;
             }
         }
 
@@ -308,6 +310,8 @@
             align-items: center;
             gap: 10px;
             text-decoration: none;
+            flex-shrink: 0;
+            white-space: nowrap;
         }
 
         .brand-logo-img {
@@ -349,12 +353,13 @@
 
         .nav-links {
             display: none;
-            gap: 20px;
+            gap: 15px;
             list-style: none;
             align-items: center;
+            flex-wrap: nowrap;
         }
 
-        @media (min-width: 1050px) {
+        @media (min-width: 1120px) {
             .nav-links {
                 display: flex;
             }
@@ -365,11 +370,12 @@
             color: var(--primary-blue);
             font-weight: 600;
             font-family: 'Montserrat', sans-serif;
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
             transition: var(--transition);
             position: relative;
+            white-space: nowrap;
         }
 
         .nav-links a:hover {
@@ -380,11 +386,12 @@
             display: flex;
             align-items: center;
             gap: 8px;
+            flex-shrink: 0;
         }
 
         @media (min-width: 640px) {
             .nav-actions {
-                gap: 12px;
+                gap: 10px;
             }
         }
 
@@ -522,6 +529,8 @@
             text-decoration: none;
             transition: var(--transition);
             letter-spacing: 0.3px;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         @media (min-width: 820px) {
@@ -2137,15 +2146,15 @@
             <div class="top-bar-items">
                 <div class="top-bar-item">
                     <i class="fas fa-map-marker-alt"></i>
-                    <span data-i18n="top_address">Fatehpur, Sampatchak, Patna-Gaya Road, Bihar</span>
+                    <span data-i18n="top_address">Sampatchak, Patna-Gaya Rd, Bihar</span>
                 </div>
                 <div class="top-bar-item">
                     <i class="fas fa-clock"></i>
-                    <span data-i18n="top_hours">Open 24x7 • All 365 Days | Staff on Site Round the Clock</span>
+                    <span data-i18n="top_hours">Open 24x7 • All 365 Days</span>
                 </div>
                 <div class="top-bar-item">
                     <i class="fas fa-file-invoice"></i>
-                    <span>GSTIN: <strong style="color: var(--accent-gold); font-family: monospace; letter-spacing: 0.5px;">10ABCFV4645B1ZP</strong></span>
+                    <span>GSTIN: <strong style="color: var(--accent-gold); font-family: monospace; letter-spacing: 0.4px;">10ABCFV4645B1ZP</strong></span>
                 </div>
             </div>
             <div class="top-bar-items">
@@ -2255,8 +2264,24 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content container">
-            <div class="hero-badge">
-                <i class="fas fa-certificate"></i> <span data-i18n="hero_badge">15+ Years Industrial Excellence • IS 15658 Certified • Open 24x7</span>
+            <div style="display: inline-flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 18px;">
+                <div class="hero-iso-stamp" style="display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.96); color: #0F4861; padding: 6px 14px 6px 8px; border-radius: 50px; border: 2px solid var(--accent-gold); box-shadow: 0 4px 16px rgba(0,0,0,0.28);">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="40" height="40" role="img" aria-label="ISO 9001:2015 Certified Stamp" style="flex-shrink: 0; transform: rotate(-6deg);">
+                        <circle cx="60" cy="60" r="56" fill="none" stroke="#0F4861" stroke-width="3.5" stroke-dasharray="4 2"/>
+                        <circle cx="60" cy="60" r="49" fill="#FFFFFF" stroke="#0F4861" stroke-width="2.5"/>
+                        <circle cx="60" cy="60" r="36" fill="none" stroke="#C6A77A" stroke-width="2"/>
+                        <text x="60" y="49" text-anchor="middle" fill="#0F4861" font-family="Arial, sans-serif" font-size="16" font-weight="900">ISO</text>
+                        <text x="60" y="67" text-anchor="middle" fill="#B48A3E" font-family="Arial, sans-serif" font-size="14" font-weight="900">9001:2015</text>
+                        <text x="60" y="83" text-anchor="middle" fill="#0F4861" font-family="Arial, sans-serif" font-size="8.5" font-weight="800" letter-spacing="1">CERTIFIED</text>
+                    </svg>
+                    <div style="text-align: left; line-height: 1.15;">
+                        <div style="font-size: 0.72rem; font-weight: 900; letter-spacing: 0.6px; text-transform: uppercase; color: #0F4861;" data-i18n="hero_iso_title">ISO 9001:2015</div>
+                        <div style="font-size: 0.66rem; font-weight: 700; color: #8A6A2E;" data-i18n="hero_iso_sub">Certified Quality</div>
+                    </div>
+                </div>
+                <div class="hero-badge" style="margin-bottom: 0;">
+                    <i class="fas fa-certificate"></i> <span data-i18n="hero_badge">ISO 9001:2015 Certified • 15+ Years Excellence • IS 15658 • Open 24x7</span>
+                </div>
             </div>
             <h1>
                 <span data-i18n="hero_title_1">Building Strong Foundations with</span>
@@ -2513,6 +2538,29 @@
                     <h3 data-i18n="stat_cert_num">100%</h3>
                     <p data-i18n="stat_cert_lbl">Tata T-130 Pigments</p>
                     <i class="fas fa-paint-brush"></i>
+                </div>
+                <div class="stat-card" style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 18px; padding: 18px 22px; text-align: left; border: 1.5px solid rgba(212, 175, 55, 0.45);">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="84" height="84" role="img" aria-label="ISO 9001:2015 Certified Stamp" style="flex-shrink: 0; transform: rotate(-6deg);">
+                        <circle cx="60" cy="60" r="56" fill="none" stroke="#0F4861" stroke-width="3" stroke-dasharray="4 2"/>
+                        <circle cx="60" cy="60" r="50" fill="#FFFFFF" stroke="#0F4861" stroke-width="2.5"/>
+                        <circle cx="60" cy="60" r="37" fill="none" stroke="#C6A77A" stroke-width="1.5"/>
+                        <path id="iso-top-arc" d="M 20,60 A 40,40 0 1,1 100,60" fill="none"/>
+                        <path id="iso-bot-arc" d="M 18,62 A 42,42 0 0,0 102,62" fill="none"/>
+                        <text fill="#0F4861" font-family="Arial, sans-serif" font-size="8.2" font-weight="800" letter-spacing="1.2">
+                            <textPath href="#iso-top-arc" startOffset="50%" text-anchor="middle">QUALITY MANAGEMENT</textPath>
+                        </text>
+                        <text fill="#0F4861" font-family="Arial, sans-serif" font-size="8.2" font-weight="800" letter-spacing="1.4">
+                            <textPath href="#iso-bot-arc" startOffset="50%" text-anchor="middle">CERTIFIED COMPANY</textPath>
+                        </text>
+                        <text x="60" y="54" text-anchor="middle" fill="#0F4861" font-family="Arial, sans-serif" font-size="14" font-weight="900">ISO</text>
+                        <text x="60" y="69" text-anchor="middle" fill="#B48A3E" font-family="Arial, sans-serif" font-size="12.5" font-weight="900">9001:2015</text>
+                        <text x="23" y="63" text-anchor="middle" fill="#B48A3E" font-size="8">&#9733;</text>
+                        <text x="97" y="63" text-anchor="middle" fill="#B48A3E" font-size="8">&#9733;</text>
+                    </svg>
+                    <div>
+                        <h3 style="font-size: 1.15rem; margin-bottom: 4px;" data-i18n="stat_iso_title">ISO 9001:2015 Certified</h3>
+                        <p style="font-size: 0.85rem; line-height: 1.4;" data-i18n="stat_iso_desc">Certified Quality Management System for consistent strength, curing precision, and zero-defect precast manufacturing.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -2785,11 +2833,21 @@
                         </a>
                     </div>
 
-                    <div style="margin-top: 20px;">
-                        <h4 style="font-size: 0.95rem; color: #FFFFFF; margin-bottom: 8px;" data-i18n="footer_tech_title">Technical Standards</h4>
-                        <p style="font-size: 0.8rem; color: rgba(255,255,255,0.7); line-height: 1.5;" data-i18n="footer_tech_desc">
-                            All precast concrete pavers, curb stones, and tiles adhere to Bureau of Indian Standards (BIS) specifications. Genuine Tata T-130 pigments.
-                        </p>
+                    <div style="margin-top: 20px; display: flex; align-items: center; gap: 14px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="64" height="64" role="img" aria-label="ISO 9001:2015 Certified Seal" style="flex-shrink: 0;">
+                            <circle cx="60" cy="60" r="55" fill="none" stroke="#C6A77A" stroke-width="2.5" stroke-dasharray="4 2"/>
+                            <circle cx="60" cy="60" r="48" fill="rgba(15, 72, 97, 0.35)" stroke="#C6A77A" stroke-width="2"/>
+                            <circle cx="60" cy="60" r="35" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+                            <text x="60" y="47" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13" font-weight="900">ISO</text>
+                            <text x="60" y="64" text-anchor="middle" fill="#C6A77A" font-family="Arial, sans-serif" font-size="12.5" font-weight="900">9001:2015</text>
+                            <text x="60" y="79" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-family="Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1">CERTIFIED</text>
+                        </svg>
+                        <div>
+                            <h4 style="font-size: 0.95rem; color: #FFFFFF; margin-bottom: 6px;" data-i18n="footer_tech_title">ISO 9001:2015 &amp; Technical Standards</h4>
+                            <p style="font-size: 0.8rem; color: rgba(255,255,255,0.7); line-height: 1.5;" data-i18n="footer_tech_desc">
+                                ISO 9001:2015 certified Quality Management System. All precast concrete pavers, curb stones, and tiles adhere to Bureau of Indian Standards (BIS) specifications. Genuine Tata T-130 pigments.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -2853,12 +2911,12 @@
         const i18nDictionary = {
             // Header & Top Bar
             "top_address": {
-                "en": "Fatehpur, Sampatchak, Patna-Gaya Road, Bihar",
-                "hi": "फतेहपुर, संपतचक, पटना-गया रोड, बिहार"
+                "en": "Sampatchak, Patna-Gaya Rd, Bihar",
+                "hi": "संपतचक, पटना-गया रोड, बिहार"
             },
             "top_hours": {
-                "en": "Open 24x7 • All 365 Days | Staff on Site Round the Clock",
-                "hi": "24x7 खुला • सभी 365 दिन | हर समय साइट पर स्टाफ उपलब्ध"
+                "en": "Open 24x7 • All 365 Days",
+                "hi": "24x7 खुला • सभी 365 दिन"
             },
             "top_linkedin": {
                 "en": "LinkedIn Official",
@@ -2928,9 +2986,25 @@
             },
 
             // Hero Section
+            "hero_iso_title": {
+                "en": "ISO 9001:2015",
+                "hi": "ISO 9001:2015"
+            },
+            "hero_iso_sub": {
+                "en": "Certified Quality",
+                "hi": "प्रमाणित गुणवत्ता"
+            },
             "hero_badge": {
-                "en": "15+ Years Industrial Excellence • IS 15658 Certified • Open 24x7",
-                "hi": "15+ वर्षों का औद्योगिक अनुभव • IS 15658 प्रमाणित • 24x7 खुला"
+                "en": "ISO 9001:2015 Certified • 15+ Years Excellence • IS 15658 • Open 24x7",
+                "hi": "ISO 9001:2015 प्रमाणित • 15+ वर्षों का अनुभव • IS 15658 • 24x7 खुला"
+            },
+            "stat_iso_title": {
+                "en": "ISO 9001:2015 Certified",
+                "hi": "ISO 9001:2015 प्रमाणित"
+            },
+            "stat_iso_desc": {
+                "en": "Certified Quality Management System for consistent strength, curing precision, and zero-defect precast manufacturing.",
+                "hi": "सटीक मजबूती, क्यूरिंग गुणवत्ता और दोष-मुक्त प्रीकास्ट निर्माण के लिए प्रमाणित गुणवत्ता प्रबंधन प्रणाली।"
             },
             "hero_title_1": {
                 "en": "Building Strong Foundations with",
@@ -3253,10 +3327,10 @@
                 "hi": "वज्र प्रीकास्ट के कर्मचारियों, प्रबंधकों और अधिकृत लेखाकारों के लिए सुरक्षित लॉगिन।"
             },
             "footer_erp_btn": { "en": "Access ERP System", "hi": "ईआरपी सिस्टम खोलें" },
-            "footer_tech_title": { "en": "Technical Standards", "hi": "तकनीकी मानक" },
+            "footer_tech_title": { "en": "ISO 9001:2015 & Technical Standards", "hi": "ISO 9001:2015 और तकनीकी मानक" },
             "footer_tech_desc": {
-                "en": "All precast concrete pavers, curb stones, and tiles adhere to Bureau of Indian Standards (BIS) specifications. Genuine Tata T-130 pigments.",
-                "hi": "सभी प्रीकास्ट कंक्रीट पेवर, कर्व स्टोन और टाइलें भारतीय मानक ब्यूरो (BIS) के अनुरूप हैं। केवल ओरिजिनल टाटा T-130 पिगमेंट।"
+                "en": "ISO 9001:2015 certified Quality Management System. All precast concrete pavers, curb stones, and tiles adhere to Bureau of Indian Standards (BIS) specifications. Genuine Tata T-130 pigments.",
+                "hi": "ISO 9001:2015 प्रमाणित गुणवत्ता प्रबंधन प्रणाली। सभी प्रीकास्ट कंक्रीट पेवर, कर्व स्टोन और टाइलें भारतीय मानक ब्यूरो (BIS) के अनुरूप हैं। केवल ओरिजिनल टाटा T-130 पिगमेंट।"
             },
             "footer_copy": {
                 "en": "© 2026 Vajra Precast Industry. All Rights Reserved. Fatehpur, Sampatchak, Patna, Bihar.",
